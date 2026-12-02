@@ -1,5 +1,9 @@
 ## Gamechanger JS/TS linting rules
 
+### Installing
+
+`eslint`, `typescript-eslint`, `typescript` and `prettier` are peer dependencies: the consuming repo installs them and picks their exact versions within the ranges in `package.json`. The ESLint plugins this config loads are regular dependencies and come with the package.
+
 ### Updating ES-Lint
 
 **Follow these steps to make updates to lint tools:**
@@ -28,6 +32,8 @@ pre-commit try-repo ../lint eslint
 ---
 
 ### Package Bumps
+
+Peer dependencies are also pinned under `devDependencies` (Yarn 1 does not install peers), so they appear in yarn.lock. When you bump one, keep its `peerDependencies` range covering the pinned version.
 
 After updating dependencies, stage package.json and yarn.lock, then run `pre-commit`. This will update the .pre-commit-hooks.yaml `additional_dependencies` section. These must be kept in sync!
 
