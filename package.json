@@ -18,7 +18,7 @@
     "main": "./index.js",
     "dependencies": {
         "@stylistic/eslint-plugin": "6.0.1",
-        "eslint-config-prettier": "10.1.8",
+        "eslint-config-prettier": "10.1.9",
         "eslint-plugin-no-only-tests": "3.4.0",
         "eslint-plugin-package-json": "1.14.0",
         "eslint-plugin-prettier": "5.5.7",
