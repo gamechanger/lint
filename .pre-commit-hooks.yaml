@@ -24,14 +24,14 @@
   files: (\.(js|mjs|cjs|ts)$|(^|/)package\.json$)
   additional_dependencies:
       - '@stylistic/eslint-plugin@6.0.1' # sync:yarn.lock
-      - 'eslint@10.15.0' # sync:yarn.lock
-      - 'eslint-config-prettier@10.1.8' # sync:yarn.lock
+      - 'eslint@10.16.0' # sync:yarn.lock
+      - 'eslint-config-prettier@10.1.9' # sync:yarn.lock
       - 'eslint-plugin-no-only-tests@3.4.0' # sync:yarn.lock
       - 'eslint-plugin-package-json@1.14.0' # sync:yarn.lock
       - 'eslint-plugin-prettier@5.5.7' # sync:yarn.lock
       - 'eslint-plugin-simple-import-sort@14.0.0' # sync:yarn.lock
       - 'import-modules@3.2.0' # sync:yarn.lock
-      - 'jsonc-eslint-parser@3.3.0' # sync:yarn.lock
+      - 'jsonc-eslint-parser@3.3.2' # sync:yarn.lock
       - 'typescript-eslint@8.74.0' # sync:yarn.lock
       - 'prettier@3.10.1' # sync:yarn.lock
       - 'typescript@6.0.3' # sync:yarn.lock
