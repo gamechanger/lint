@@ -2,11 +2,6 @@
 # yarn lockfile v1
 
 
-"@altano/repository-tools@^2.0.1":
-  version "2.0.3"
-  resolved "https://registry.yarnpkg.com/@altano/repository-tools/-/repository-tools-2.0.3.tgz#55a48a1ac575fb0f255e77c0266c48d4a2f98c90"
-  integrity sha512-cSR/ZYDF6Wp9OeAJMyLYYN1GenAAhV17W+w38ELP+3c5Ltsy9jkkCymi33nz/qnXyef3n6Fbr1h2yt3dvUN5sQ==
-
 "@cacheable/memory@^2.2.0":
   version "2.2.0"
   resolved "https://registry.yarnpkg.com/@cacheable/memory/-/memory-2.2.0.tgz#72aeb8b051f6d597d10ac8595b94ad8302bd2239"
@@ -328,6 +323,11 @@ detect-indent@^7.0.2:
   resolved "https://registry.yarnpkg.com/detect-indent/-/detect-indent-7.0.2.tgz#16c516bf75d4b2f759f68214554996d467c8d648"
   integrity sha512-y+8xyqdGLL+6sh0tVeHcfP/QDd8gUgbasolJJpY7NgeQGSZ739bDtSiaiDgtoicy+mtYB81dKLxO9xRhCyIB3A==
 
+detect-indent@^8.0.0:
+  version "8.0.0"
+  resolved "https://registry.yarnpkg.com/detect-indent/-/detect-indent-8.0.0.tgz#578514f158a147ac8aa8975d2d40ae2468018bcc"
+  integrity sha512-HlWK0LJsJgrcP7DRpdg4mSOIIOdmPKMBOWlY0fzdcOsGs7DyMgxSwQyshf3ULxaX9te++IFCIVxQKSTL88zQOg==
+
 detect-newline@^4.0.1:
   version "4.0.1"
   resolved "https://registry.yarnpkg.com/detect-newline/-/detect-newline-4.0.1.tgz#fcefdb5713e1fb8cb2839b8b6ee22e6716ab8f23"
@@ -343,11 +343,6 @@ eslint-config-prettier@10.1.9:
   resolved "https://registry.yarnpkg.com/eslint-config-prettier/-/eslint-config-prettier-10.1.9.tgz#748a96b6537d6dae9580b29e26014c4fbe791faa"
   integrity sha512-JnOR0K4u67CWOiSS3vaduGlLUWS32lGiyglMIV6AyvK9DBRpS+QhR2ESKaUe2eWGRsdVmrxy77yaOk2hzDa4Bg==
 
-eslint-fix-utils@~0.4.3:
-  version "0.4.4"
-  resolved "https://registry.yarnpkg.com/eslint-fix-utils/-/eslint-fix-utils-0.4.4.tgz#afa806c05a1a086cd7085393f20acf5303aeeb0f"
-  integrity sha512-9reP0fw++eZv0qs0ji8U1G9a+j8yWQW1RT8Wrlw32JlhQJDiweVX98kyDrJq6G7jdOLgKwmj0nPghyMadsOgHQ==
-
 eslint-json-compat-utils@^0.2.3:
   version "0.2.3"
   resolved "https://registry.yarnpkg.com/eslint-json-compat-utils/-/eslint-json-compat-utils-0.2.3.tgz#f6ef27e80c750b56cbedb4de67a10b1d47f0a8a7"
@@ -360,23 +355,22 @@ eslint-plugin-no-only-tests@3.4.0:
   resolved "https://registry.yarnpkg.com/eslint-plugin-no-only-tests/-/eslint-plugin-no-only-tests-3.4.0.tgz#a457d2c559bda3301ce5a75147b8ba447186e88a"
   integrity sha512-4S3/9Nb7A2tiMcpzEQE9bQSlpeOz6WJkgryBuou/SA8W2x2c8Zf4j0NvTKBjv6qNhF9T79tmkecm/0CHqV0UGg==
 
-eslint-plugin-package-json@1.14.0:
-  version "1.14.0"
-  resolved "https://registry.yarnpkg.com/eslint-plugin-package-json/-/eslint-plugin-package-json-1.14.0.tgz#eeda51c59550abc6ec59ded3360dddc99435443c"
-  integrity sha512-EF4oCRtyhJz+SQCKOiCfdbButYIraXd19W7/pEVrDCGzRDWv91Kgd7eTbWywhbPd4zOsThbDLOQHe9B1oSjOZA==
+eslint-plugin-package-json@1.15.3:
+  version "1.15.3"
+  resolved "https://registry.yarnpkg.com/eslint-plugin-package-json/-/eslint-plugin-package-json-1.15.3.tgz#02d610169212b86bf66fac314d5c2dac322210b0"
+  integrity sha512-37UjGQj00mbmTqxKtufEt3tu0/H7WmqBGLNxgsB6X6e8Ncq6urAiRJFMBDP5It32x/SlJ3E2NaGXe/i1q3UcNQ==
   dependencies:
-    "@altano/repository-tools" "^2.0.1"
     "@types/estree" "^1.0.0"
     change-case "^5.4.4"
-    detect-indent "^7.0.2"
+    detect-indent "^8.0.0"
     detect-newline "^4.0.1"
-    eslint-fix-utils "~0.4.3"
     eslint-json-compat-utils "^0.2.3"
     jsonc-eslint-parser "^3.1.0"
+    package-json-scripts-portability "^0.0.4"
     package-json-validator "^1.6.0"
-    semver "^7.7.3"
     sort-object-keys "^2.0.0"
     sort-package-json "^4.0.0"
+    verkit "^0.5.0"
 
 eslint-plugin-prettier@5.5.7:
   version "5.5.7"
@@ -712,6 +706,13 @@ p-locate@^5.0.0:
   dependencies:
     p-limit "^3.0.2"
 
+package-json-scripts-portability@^0.0.4:
+  version "0.0.4"
+  resolved "https://registry.yarnpkg.com/package-json-scripts-portability/-/package-json-scripts-portability-0.0.4.tgz#e35a56dbd1483888267a50cca81f1968643b6113"
+  integrity sha512-uTFLbf4VURfTIfU1Or1iA0DmF+bC5KmwPXK/kRCgGcHc8ctf7tMh4OvHqyHvd1jCEkjbop67J1sZmp+p4iDDnw==
+  dependencies:
+    unbash "6.0.5"
+
 package-json-validator@^1.6.0:
   version "1.6.1"
   resolved "https://registry.yarnpkg.com/package-json-validator/-/package-json-validator-1.6.1.tgz#d63ceb7514f9427fc154c78b055c13b9f34a8acf"
@@ -879,6 +880,11 @@ typescript@6.0.3:
   version "6.0.3"
   resolved "https://registry.yarnpkg.com/typescript/-/typescript-6.0.3.tgz#90251dc007916e972786cb94d74d15b185577d21"
   integrity sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==
+
+unbash@6.0.5:
+  version "6.0.5"
+  resolved "https://registry.yarnpkg.com/unbash/-/unbash-6.0.5.tgz#d8215faefb75a9b09157dbb0e6c4cf278fd85906"
+  integrity sha512-5P8o+nYRueKpHxmemofYqZRZCSWAi+Tqy31MQS8l/sT54Z+Axn55N9CnWPo19BxxJD4wYYf6RqlcURhWkrFXew==
 
 uri-js@^4.2.2:
   version "4.4.1"
